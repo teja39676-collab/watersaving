@@ -1,0 +1,219 @@
+
+/* GLOBAL STYLES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #d4f5e9);
+    color: #333;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: #008c95;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #005f66;
+}
+
+
+/* LOGIN AND REGISTER */
+
+.login-container,
+.register-container {
+    background: white;
+    width: 380px;
+    max-width: 90%;
+    margin: 70px auto;
+    padding: 35px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.login-container h1,
+.register-container h1 {
+    color: #008c95;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.login-container h2,
+.register-container h2 {
+    margin-bottom: 25px;
+    color: #444;
+}
+
+
+/* INPUT FIELDS */
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #008c95;
+    box-shadow: 0 0 5px rgba(0, 140, 149, 0.3);
+}
+
+
+/* BUTTONS */
+
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 12px;
+    background: #008c95;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #006b75;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* LOGIN AND REGISTER PARAGRAPHS */
+
+.login-container p,
+.register-container p {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+
+/* DASHBOARD */
+
+.dashboard-container {
+    min-height: 100vh;
+    padding: 40px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #e0f7fa, #d4f5e9);
+}
+
+.dashboard-container h1 {
+    color: #007f8b;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.dashboard-container h2 {
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.dashboard-container p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+
+/* DASHBOARD CARDS */
+
+.dashboard-cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 1100px;
+}
+
+.card {
+    background: white;
+    width: 230px;
+    min-height: 150px;
+    padding: 25px 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 9px 22px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: #008c95;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    color: #333;
+    font-size: 25px;
+}
+
+
+/* DASHBOARD LOGOUT BUTTON */
+
+.dashboard-container button {
+    width: 160px;
+    background: #e74c3c;
+}
+
+.dashboard-container button:hover {
+    background: #c0392b;
+}
+
+
+/* ERROR MESSAGE */
+
+.error-message {
+    color: red;
+    margin-top: 12px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .login-container,
+    .register-container {
+        width: 90%;
+        margin: 40px auto;
+        padding: 25px;
+    }
+
+    .dashboard-container h1 {
+        font-size: 26px;
+    }
+
+    .dashboard-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 350px;
+    }
+}
